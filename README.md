@@ -319,14 +319,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **TensorFlow/Keras**: For deep learning model implementation
 - **SciPy/NumPy**: For signal processing algorithms
 
-## 📞 Support
-
-- **Documentation**: [Wiki](https://github.com/yourusername/ecg-analysis/wiki)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/ecg-analysis/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/ecg-analysis/discussions)
-- **Email**: support@ecg-analysis.com
-
----
 
 **⚠️ Medical Disclaimer**: This software is for research and educational purposes only. It is not intended for clinical diagnosis or treatment decisions. Always consult with qualified medical professionals for clinical applications.
 
