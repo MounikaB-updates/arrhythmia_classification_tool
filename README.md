@@ -164,19 +164,6 @@ git push origin main
 
 Your app will be live at `https://your-app.streamlit.app`
 
-### Docker
-```bash
-docker build -t ecg-app .
-docker run -p 8501:8501 ecg-app
-```
-
-### Google Cloud Run
-```bash
-gcloud builds submit --tag gcr.io/PROJECT_ID/ecg-app
-gcloud run deploy ecg-app --image gcr.io/PROJECT_ID/ecg-app --platform managed
-```
-
-See `DEPLOYMENT_GUIDE.md` for detailed instructions.
 
 ## Technical Details
 
@@ -199,10 +186,6 @@ Trainable params: 156,803
 Training time: ~10 minutes (GPU)
 ```
 
-**Data Augmentation:**
-- Amplitude scaling (0.9-1.1x)
-- Time shifting (±5 samples)
-- Gaussian noise (SNR > 20dB)
 
 ## Research Notebooks
 
@@ -265,4 +248,4 @@ MIT License - see LICENSE file for details.
 
 **Questions or issues?** Open an issue on GitHub or check the deployment guide for troubleshooting.
 
-**Live Demo:** [Your Streamlit Cloud URL]
+**Live Demo:** [https://arrhythmia-classification-risk.streamlit.app/]
