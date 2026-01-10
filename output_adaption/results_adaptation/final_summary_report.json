@@ -1,0 +1,42 @@
+{
+  "experiment_summary": {
+    "exp4_5pct": {
+      "mean_accuracy": 0.960536779554523,
+      "mean_high_risk_recall": 0.9590935844614479,
+      "models_above_90_threshold": 6,
+      "total_models": 6
+    },
+    "exp6_20pct": {
+      "mean_accuracy": 0.980156108036673,
+      "mean_high_risk_recall": 0.9727809272346043,
+      "models_above_90_threshold": 6,
+      "total_models": 6
+    }
+  },
+  "improvements": {
+    "accuracy_improvement_pct": 1.9619328482149978,
+    "high_risk_recall_improvement_pct": 1.368734277315642
+  },
+  "top_models": {
+    "best_high_risk_recall": {
+      "model": "Hybrid_CNN_LSTM (20%)",
+      "high_risk_recall": 0.9812068028267453,
+      "accuracy": 0.989221111753531
+    },
+    "best_overall_accuracy": {
+      "model": "Hybrid_CNN_LSTM (20%)",
+      "accuracy": 0.989221111753531,
+      "high_risk_recall": 0.9812068028267453
+    },
+    "most_efficient": {
+      "model": "Simple_CNN (5%)",
+      "efficiency": 0.876894749227191,
+      "training_time_min": 1.1071527481079102
+    }
+  },
+  "recommendations": {
+    "production_model": "Hybrid_CNN_LSTM (20%)",
+    "fast_prototyping_model": "Simple_CNN (5%)",
+    "recommended_adaptation_percentage": "5-10%"
+  }
+}

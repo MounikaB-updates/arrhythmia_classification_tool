@@ -1,0 +1,15 @@
+{
+  "model_name": "Transformer_Encoder",
+  "accuracy": 0.9547613913793463,
+  "precision": 0.7085288697141193,
+  "recall": 0.8165225460238393,
+  "f1": 0.7447571468737312,
+  "recall_normal": 0.9628764073331333,
+  "recall_moderate": 0.5510428100987925,
+  "recall_high": 0.935648420639592,
+  "trainable_params": 281859,
+  "training_time_minutes": 10.96774841149648,
+  "adaptation_ratio": 5,
+  "experiment": "exp4_5pct",
+  "timestamp": "2026-01-09 19:42:14"
+}

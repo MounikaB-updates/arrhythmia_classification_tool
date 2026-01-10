@@ -18,11 +18,11 @@ import os
 # Add the project root directory to the path
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
-# Import page modules
+# Import page modules - using simplified versions
 from streamlit_app.pages.home import show as show_home
-from streamlit_app.pages.analysis import show as show_analysis
-from streamlit_app.pages.visualization import show as show_visualization
-from streamlit_app.pages.classification import show as show_classification
+from streamlit_app.pages.analysis_simple import show as show_analysis
+from streamlit_app.pages.visualization_simple import show as show_visualization
+from streamlit_app.pages.classification_simple import show as show_classification
 
 # Custom CSS
 def load_css():

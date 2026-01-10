@@ -1,6 +1,101 @@
-# Jupyter Notebooks
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
 .ipynb_checkpoints
-ECG_venv
-data
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Logs
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment variables
 .env
-models
+.env.local
+.env.*.local
+
+# Training code (not used by Streamlit app)
+src/
+data_processing/
+pqrst_detection/
+
+# Old models (not used by app)
+output_cross_db/models_cross_db/
+
+# Data files (keep only samples)
+data/mitbih/*
+!data/mitbih/200.atr
+!data/mitbih/200.dat
+!data/mitbih/200.hea
+!data/mitbih/100.atr
+!data/mitbih/100.dat
+!data/mitbih/100.hea
+data/mitbih-sup/
+data/st/
+data/incart/
+
+# Archives
+../archive*/
+
+# Temporary files
+test_*.py
+check_*.py
+*_test.py
+*_backup.*
+*.tmp
+*.bak

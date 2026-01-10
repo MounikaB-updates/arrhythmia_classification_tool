@@ -1,0 +1,15 @@
+{
+  "model_name": "LSTM",
+  "accuracy": 0.9791029982654662,
+  "precision": 0.8450168212727937,
+  "recall": 0.9209463061964587,
+  "f1": 0.8788909682896996,
+  "recall_normal": 0.9823268547426847,
+  "recall_moderate": 0.8076923076923077,
+  "recall_high": 0.9728197561543838,
+  "trainable_params": 45571,
+  "training_time_minutes": 53.37996648947398,
+  "adaptation_ratio": 20,
+  "experiment": "exp6_20pct",
+  "timestamp": "2026-01-09 20:58:14"
+}

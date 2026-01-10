@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-01-09T04:17:48.202216",
+  "num_models": 7,
+  "training_database": "MIT-BIH ARR + SVA Combined",
+  "test_database": "St. Petersburg INCART",
+  "num_classes": 3,
+  "class_names": [
+    "Normal",
+    "Moderate Risk (SVE)",
+    "High Risk (VE)"
+  ],
+  "training_samples": 127971,
+  "validation_samples": 11332,
+  "test_samples": 151337,
+  "epochs": 50,
+  "batch_size": 64
+}

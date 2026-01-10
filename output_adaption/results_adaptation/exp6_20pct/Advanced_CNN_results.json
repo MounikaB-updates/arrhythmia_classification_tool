@@ -1,0 +1,15 @@
+{
+  "model_name": "Advanced_CNN",
+  "accuracy": 0.966093995209383,
+  "precision": 0.749884645784856,
+  "recall": 0.9091582545894394,
+  "f1": 0.7949823972989373,
+  "recall_normal": 0.9683383493188573,
+  "recall_moderate": 0.7907431551499348,
+  "recall_high": 0.9683932592995262,
+  "trainable_params": 99075,
+  "training_time_minutes": 4.5346009294192,
+  "adaptation_ratio": 20,
+  "experiment": "exp6_20pct",
+  "timestamp": "2026-01-09 21:02:51"
+}

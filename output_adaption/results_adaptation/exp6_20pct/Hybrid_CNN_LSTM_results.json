@@ -1,0 +1,15 @@
+{
+  "model_name": "Hybrid_CNN_LSTM",
+  "accuracy": 0.989221111753531,
+  "precision": 0.919788863168324,
+  "recall": 0.9244486334903547,
+  "f1": 0.9220965896957208,
+  "recall_normal": 0.9929213662231973,
+  "recall_moderate": 0.7992177314211213,
+  "recall_high": 0.9812068028267453,
+  "trainable_params": 156803,
+  "training_time_minutes": 10.392844251791637,
+  "adaptation_ratio": 20,
+  "experiment": "exp6_20pct",
+  "timestamp": "2026-01-09 21:13:25"
+}

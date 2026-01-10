@@ -1,0 +1,22 @@
+Model,Class,Precision,Recall,F1-Score
+Simple_CNN,Normal,0.9595,0.9071,0.9325
+Simple_CNN,Moderate Risk (SVE),0.0955,0.1929,0.1277
+Simple_CNN,High Risk (VE),0.5716,0.7607,0.6528
+LSTM,Normal,0.9394,0.8882,0.9131
+LSTM,Moderate Risk (SVE),0.0663,0.4114,0.1142
+LSTM,High Risk (VE),0.6304,0.5244,0.5725
+Advanced_CNN,Normal,0.9363,0.8373,0.884
+Advanced_CNN,Moderate Risk (SVE),0.058,0.1449,0.0829
+Advanced_CNN,High Risk (VE),0.3209,0.5449,0.4039
+Hybrid_CNN_LSTM,Normal,0.9446,0.7127,0.8124
+Hybrid_CNN_LSTM,Moderate Risk (SVE),0.0343,0.2049,0.0588
+Hybrid_CNN_LSTM,High Risk (VE),0.2789,0.6809,0.3957
+Attention_CNN,Normal,0.956,0.7414,0.8352
+Attention_CNN,Moderate Risk (SVE),0.0368,0.2534,0.0643
+Attention_CNN,High Risk (VE),0.3451,0.7448,0.4717
+Transformer_Encoder,Normal,0.9205,0.8003,0.8562
+Transformer_Encoder,Moderate Risk (SVE),0.025,0.1277,0.0418
+Transformer_Encoder,High Risk (VE),0.2744,0.4364,0.3369
+Attention_LSTM,Normal,0.9264,0.7801,0.847
+Attention_LSTM,Moderate Risk (SVE),0.0407,0.304,0.0717
+Attention_LSTM,High Risk (VE),0.3288,0.5052,0.3984
